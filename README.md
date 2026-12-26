@@ -1,2 +1,2 @@
-# passwort-generator-python
-Ein kleines Python-tool zum erstellen und prufen sicherer passworter
+# Passwort Tool 
+Mein kleines Python-Tool zum Erstellen und Pruefen von Passwoertern. 
